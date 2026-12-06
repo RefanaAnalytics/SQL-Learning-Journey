@@ -1,0 +1,18 @@
+SQL Comparison Operators
+
+Tool: PostgreSQL (pgAdmin 4)
+
+Topics Covered:
+
+- Equal To (=)
+- Not Equal To (!=, <>)
+- Greater Than (>)
+- Greater Than or Equal To (>=)
+- Less Than (<)
+- Less Than or Equal To (<=)
+- BETWEEN
+- IN
+- IS NULL
+
+Learning Objective:
+Practiced SQL comparison operators using SELECT and WHERE clauses to filter employee records based on location, salary, and age.
