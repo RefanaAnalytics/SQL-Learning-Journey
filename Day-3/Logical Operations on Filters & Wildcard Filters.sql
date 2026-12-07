@@ -1,40 +1,28 @@
-SQL Learning Journey – Day 2 🚀
+--WHERE OPERATOR
+SELECT * FROM employee WHERE Location='Chennai';
 
-Topic: WHERE Operators & Pattern Matching
+--AND & OR OPERATOR Also It's Multiple Use 
+SELECT * FROM employee WHERE Location='Chennai' AND Age>='40';
+SELECT * FROM employee WHERE Location='Chennai' OR Location='Madurai';
+SELECT * FROM employee WHERE Location='Chennai' AND Jobrole='Web Developer' AND Age>='30';
+SELECT * FROM employee WHERE (Location='Chennai' OR Location='Madurai') AND Age>='30';
 
-Tool Used: PostgreSQL (pgAdmin 4)
+--LIKE 
+--PERCENTAGE - Zero or More characters
+SELECT Location FROM employee WHERE Location LIKE 'C%';
+SELECT Location FROM employee WHERE Location LIKE '%i';
+SELECT Location FROM employee WHERE Location LIKE '%nn%';
+SELECT Location FROM employee WHERE Location LIKE '%lo%';
+SELECT Location FROM employee WHERE Location LIKE 'B%e';
+SELECT Location FROM employee WHERE Location LIKE 'Che%';
 
-📚 Concepts Practised
+--UNDERSCORE(__) - Exactly Only ONE charecter
+SELECT Location FROM employee WHERE Location LIKE 'Che____';
+SELECT Location FROM employee WHERE Location LIKE 'C_i%';
 
-1. WHERE Clause
-2. AND Operator
-3. OR Operator
-4. Multiple Conditions
-5. LIKE Operator
-6. Wildcards (%)
-7. Underscore (_) – Single Character Matching
-8. ILIKE – Case-Insensitive Pattern Matching
-9. SIMILAR TO – Pattern Matching
+--ILIKE Incase Sensitive (Accept Capital And Small Letters)
+SELECT Location FROM employee WHERE Location ILIKE 'c%';
 
-💻 Practical Exercises
-
-- Filter employees based on location.
-- Apply multiple conditions using AND and OR.
-- Search city names using LIKE.
-- Practise pattern matching with wildcards.
-- Filter records using ILIKE and SIMILAR TO.
-
-🎯 Key Learning
-
-Learned how to retrieve specific records from employee datasets using SQL filtering and pattern-matching operators.
-
-🛠️ Skills
-
-- SQL
-- PostgreSQL
-- Data Filtering
-- Pattern Matching
-
-Learning Today, Analysing Tomorrow! 📊
-
-#SQL #PostgreSQL #DataAnalytics #LearningJourney
+--SIMILAR TO
+SELECT Location FROM employee WHERE Location SIMILAR TO '[M%i]%';
+SELECT Location FROM employee WHERE Location SIMILAR TO '(Ch|Co|Ma)%';
