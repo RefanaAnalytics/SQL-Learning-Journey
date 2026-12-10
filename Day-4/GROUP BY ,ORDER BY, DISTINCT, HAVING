@@ -1,1 +1,31 @@
+SQL Learning Journey – Day 6
 
+Topics Practiced
+
+Today, I practiced SQL queries using PostgreSQL and pgAdmin 4.
+
+Concepts Covered
+
+- GROUP BY
+- DISTINCT
+- ORDER BY
+- COUNT()
+- SUM()
+- Multiple GROUP BY
+- HAVING
+
+Practical Exercises
+
+1. Count customers city-wise.
+2. Retrieve unique product categories.
+3. Calculate total sales by city.
+4. Count products purchased by each customer.
+5. Count distinct products per customer.
+6. Calculate sales by customer and category.
+7. Filter grouped results using HAVING.
+
+Tool Used: PostgreSQL – pgAdmin 4
+
+Learning Goal: Building strong SQL skills through hands-on practice.
+
+#SQL #PostgreSQL #DataAnalytics
